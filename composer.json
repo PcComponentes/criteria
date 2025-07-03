@@ -3,6 +3,10 @@
   "description": "Helper classes for implement filter/criteria pattern",
   "authors": [
     {
+      "name": "Cristian Almohalla Gómez",
+      "email": "34070946+calmohallag@users.noreply.github.com"
+    },
+    {
       "name": "Aaron Bernabeu Rodríguez",
       "email": "3294776+AaronBernabeu@users.noreply.github.com"
     }
